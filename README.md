@@ -1,103 +1,78 @@
 # Jianyuan_Gui_Games_Programming
-Games programming coursework repository for Unity assignments and the final game project.
+Games Programming course repository for Unity assignments and the final game project.
 
 ## Overview
-This repository is used to organize coursework deliverables, prototypes, and development documents for the Games Programming course.
+This repository contains both classroom deliverables and the long-term final project.
 
-The long-term featured project is **AshenSpire / 灰烬尖塔**:
+The current featured project is **AshenSpire / 灰烬尖塔**:
 
-- A dark fantasy 2D pixel ARPG with a roguelike trial tower
-- Main loop: `overworld exploration -> enter the tower -> gain random blessings -> defeat bosses -> return with rewards -> grow stronger`
-- Core theme: memory, fate, kingship, fire, and whether power saves the world or prolongs its curse
+- Genre: `2D pixel ACT + ARPG`
+- Style: dark fantasy, ruined kingdom, ash, gothic village ruins
+- Engine target: `Unity 2022.3.62f3`
+- Current production scope: one polished starting-map vertical slice
 
 ## Current Repository Contents
-- [assignments/solar-system-demo](</D:/LearnProject/Jianyuan_Gui_Games_Programming/assignments/solar-system-demo>): completed Unity classroom assignment for an interactive solar system demo
-- `prototype.jpg`: visual reference stored at repository root
+- [assignments/solar-system-demo](</D:/LearnProject/Jianyuan_Gui_Games_Programming/assignments/solar-system-demo>): completed classroom Unity assignment
+- `ashen-spire/`: main final-project Unity repository directory
+- `prototype.jpg`: early visual reference
 
-Detailed setup and operation notes for the classroom assignment are documented in:
+## Main Project: AshenSpire
+**AshenSpire / 灰烬尖塔** is the formal final project for this course.
 
-- [assignments/solar-system-demo/README.md](</D:/LearnProject/Jianyuan_Gui_Games_Programming/assignments/solar-system-demo/README.md>)
+### Current Project Positioning
+- Genre: `2D pixel ACT + ARPG`
+- Perspective: side-scrolling exploration and real-time combat
+- Current map scope: `Ashen Village / 灰烬村` only
+- Current deliverable goal: a playable vertical slice with movement, combat, NPC interaction, and a clear beginning-to-exit flow
 
-## Final Project Direction: AshenSpire
-**AshenSpire / 灰烬尖塔** is planned as the final course project.
+### Current One-Sentence Pitch
+An amnesiac warrior awakens near a ruined ash-covered village and fights through its broken roads, chapel, and outer gate to uncover the first clues of a fallen kingdom.
 
-### Project Positioning
-- Genre: `2D pixel ARPG + Roguelike trial tower`
-- Structure: side-scrolling overworld exploration + tower dungeon runs
-- Setting: dark fantasy, ruined kingdom, curse, ancient trial
-- Engine target: `Unity 2022.3.62f3`
-- Recommended template: `Universal 2D`
+### Current Development Focus
+1. Complete one formal starting map.
+2. Stabilize player movement, combat, and state logic.
+3. Add basic enemies, NPCs, and UI.
+4. Establish a strong art direction and clean Unity project structure.
 
-### One-Sentence Pitch
-In a ruined kingdom consumed by ash, an amnesiac exile explores the overworld and challenges the Ashen Spire to recover lost power, uncover their identity, and decide the fate of a dying world.
-
-### Core Gameplay Loop
-1. Explore the main world and unlock new routes.
-2. Fight enemies and elite encounters in ARPG-style combat.
-3. Enter the Ashen Spire for roguelike trial runs.
-4. Choose temporary blessings during the tower climb.
-5. Defeat bosses and bring rewards back to the overworld.
-6. Use permanent upgrades to push deeper into both exploration and tower progression.
-
-### Planned World Structure
-- Ashen Village
-- Blackroot Forest
-- Bellgrave Cemetery
-- Outer Ring of the Kingdom
-- Ashen Spire
-
-### Major Characters
-- The Nameless One
+### Current Key Characters
+- Ash, the player character
 - Sister Aileen
 - Ulf the Blacksmith
-- Moen the Raven Merchant
-- Voice of the Tower
-- The Ashen King
+- Moen the Merchant
 
-## Development Roadmap
-The project roadmap is organized into these eight stages:
-
-1. Project initialization
-2. Player core movement and control
-3. Combat core systems
-4. Main world exploration structure
-5. Roguelike tower systems
-6. Growth and reward systems
-7. Story, UI, and audio
-8. Polish, testing, and build export
-
-Priority principle:
-
-> Build the gameplay loop first, then expand content, then polish presentation.
+### Current Map Scope
+- Awakening Shrine
+- Village Approach
+- Main Village Road
+- Chapel
+- Blacksmith Area
+- Outer Gate / Exit
 
 ## Repository Structure
 ```text
 Jianyuan_Gui_Games_Programming/
   assignments/
     solar-system-demo/
+  ashen-spire/
+    Assets/
+    Docs/
+    Packages/
+    ProjectSettings/
   prototype.jpg
   README.md
 ```
 
-Planned addition later in development:
-
-```text
-assignments/
-  ashen-spire/
-```
-
-## Tools and Version Notes
-- Unity-generated folders such as `Library/`, `Temp/`, and `Build/` are not committed
-- The classroom solar system project and the final project should be kept as separate Unity projects
+## Unity Project Notes
+- Unity-generated folders such as `Library/`, `Temp/`, `Logs/`, and `UserSettings/` are not committed
+- The classroom solar system project remains separate from the final project
 - Recommended Unity version for AshenSpire: `2022.3.62f3`
 
-## Course Goal
-The final deliverable is not just a concept, but a playable project that can:
+## Goal
+The current target is not a full multi-region game yet, but a solid playable foundation that already demonstrates:
 
-- run reliably
-- support exploration
-- support combat
-- allow tower entry
-- grant upgrades
-- feature boss fights
-- return rewards to the main world progression loop
+- stable movement
+- stable combat
+- one complete map
+- NPC interaction
+- atmosphere and visual direction
+- a clean base for later expansion
