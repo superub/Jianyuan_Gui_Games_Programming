@@ -1,0 +1,2622 @@
+fileFormatVersion: 2
+guid: 86ad7af2c67ceef4bbfc98c67788b77b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: High-quality materials_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2654
+        width: 385
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e815b1ac5c46b724096b24aa3955e7d0
+      internalID: 478502024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 2654
+        width: 374
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c922ac3b1af19264d898377394a3438c
+      internalID: 549941725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_2
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 2654
+        width: 379
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8284201bf7805c746abb7cdc8fb90113
+      internalID: -1733874383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_3
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 2654
+        width: 379
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8604d360f80c90d45996e45f9770bb4b
+      internalID: 624982735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_4
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 2654
+        width: 366
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3670834dbca2445ab3fa888960fb2a
+      internalID: 167992318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_5
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2657
+        width: 385
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f955425de108a54a9d2976772884d22
+      internalID: -675911608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_6
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 2657
+        width: 382
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b28b653b362d14ba49cf7c66a692d1
+      internalID: -1786494700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_7
+      rect:
+        serializedVersion: 2
+        x: 2827
+        y: 2654
+        width: 382
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ee290d555fbcf54ab037916e02ba4d6
+      internalID: 1780970857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_8
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 2657
+        width: 382
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962fdc25d506a12478d7e0ba1bb49495
+      internalID: 1340926098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_9
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 2657
+        width: 380
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e19d95944a96c43a7c362418f7d78c
+      internalID: 20171289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_10
+      rect:
+        serializedVersion: 2
+        x: 4029
+        y: 2657
+        width: 379
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d62d45181c03641bc9bacc1a13e976
+      internalID: -2101862745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_11
+      rect:
+        serializedVersion: 2
+        x: 4436
+        y: 2654
+        width: 360
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3208d0217e7190f4c9c2ff81ae759a81
+      internalID: 560582502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_12
+      rect:
+        serializedVersion: 2
+        x: 4851
+        y: 2657
+        width: 324
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce58afdec8ed0c546bf1706e2f57d11b
+      internalID: -1632692548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_13
+      rect:
+        serializedVersion: 2
+        x: 5233
+        y: 2657
+        width: 391
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01ba61156c5c6384a94bd7440024442f
+      internalID: 1516795572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_14
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2214
+        width: 382
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4778fb7cae771e54f859ab0bf4e5bf1d
+      internalID: -1631492822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_15
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 2214
+        width: 377
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e06f019b769824aaa5617e8c0c2ff1
+      internalID: -821300339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_16
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 2211
+        width: 379
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c32388c80c2e364ca81407be3ce7ff4
+      internalID: 730108554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_17
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 2214
+        width: 379
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eb37855a194d6f4dae2ae78647e5518
+      internalID: 48880400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_18
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 2206
+        width: 377
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca0a18c27efdd14fba849fc8d889cb3
+      internalID: 916996410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_19
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 2208
+        width: 383
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4105affc66e39e4e9632269a7f6dada
+      internalID: -1212283649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_20
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 2208
+        width: 376
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0854c78331413249a5350f47053a1aa
+      internalID: 1600744504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_21
+      rect:
+        serializedVersion: 2
+        x: 2824
+        y: 2208
+        width: 385
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd0e8ef4902e6104fae971ffcc079540
+      internalID: 517121439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_22
+      rect:
+        serializedVersion: 2
+        x: 3228
+        y: 2206
+        width: 366
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd99e0444ff43d4fa0ed1c892c642ef
+      internalID: -853960427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_23
+      rect:
+        serializedVersion: 2
+        x: 3624
+        y: 2206
+        width: 383
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a1949228466a4448bae0ed1ec4350b
+      internalID: -1421451465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_24
+      rect:
+        serializedVersion: 2
+        x: 4029
+        y: 2208
+        width: 371
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200d28ece59ec2946b49c36e3fb5415a
+      internalID: -1574882263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_25
+      rect:
+        serializedVersion: 2
+        x: 4433
+        y: 2208
+        width: 374
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb21bdb8d8ae3b4ca97a126beb1c53d
+      internalID: -1553163875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_26
+      rect:
+        serializedVersion: 2
+        x: 4837
+        y: 2208
+        width: 371
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c7963667f084b42983899b6eba93c5
+      internalID: 1264500470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_27
+      rect:
+        serializedVersion: 2
+        x: 5236
+        y: 2208
+        width: 377
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63c1b405c537924d9bc6d2bd81610cb
+      internalID: 1681281214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_28
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1768
+        width: 297
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3363e6c74e45fe9438eabb4e8819c1ee
+      internalID: -1118951220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_29
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1755
+        width: 333
+        height: 404
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11641a88ef8423a46923b33faf126b55
+      internalID: -1414712729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_30
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1766
+        width: 341
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad875af0b34ed04697797bf744ab2bc
+      internalID: 25653452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_31
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1768
+        width: 313
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22cf5924a604404a94336b70c0865da
+      internalID: 1282164429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_32
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1760
+        width: 374
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532755d28023bd14ebf3402a6954ce3a
+      internalID: -2023328503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_33
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 1763
+        width: 374
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af71ec6c257f69b4d99d4dda62000f35
+      internalID: -673190529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_34
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 1771
+        width: 365
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99bcf47a30eb5148ab8e7e9479ef017
+      internalID: -680037759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_35
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 1755
+        width: 363
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a822ac32ae0416a40ae4390a4882b863
+      internalID: -807227700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_36
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 1755
+        width: 365
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f4fa73e7d0b34429d315d50a57d69b
+      internalID: 757218545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_37
+      rect:
+        serializedVersion: 2
+        x: 3635
+        y: 1755
+        width: 366
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c3ea6f894b02c498a43be00fedb4af
+      internalID: -947283899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_38
+      rect:
+        serializedVersion: 2
+        x: 4048
+        y: 1760
+        width: 357
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c200758afc6b4f94a8ec45d1bbee1a08
+      internalID: 1984414338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_39
+      rect:
+        serializedVersion: 2
+        x: 4452
+        y: 1768
+        width: 344
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eb5400a3f140de4b852f21db0bbfc2f
+      internalID: -876486358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_40
+      rect:
+        serializedVersion: 2
+        x: 4848
+        y: 1771
+        width: 355
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1f5cee725e14d42ba1c12ed9a65f14
+      internalID: 152502050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_41
+      rect:
+        serializedVersion: 2
+        x: 5263
+        y: 1768
+        width: 347
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8eaab938480b5c4bb4fe7a9a4006edb
+      internalID: 2039352046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_42
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1312
+        width: 365
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7991ecf989c217346beb893a7560b7d1
+      internalID: 1503841146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_43
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1312
+        width: 368
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110b1f72526894d48a7860e72cb5c549
+      internalID: 2052388402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_44
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1315
+        width: 376
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55d39e9e6cabdd45879228b9562f962
+      internalID: -516496177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_45
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1315
+        width: 371
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90cbef67e8e59084389c703844a83a7d
+      internalID: -523622584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_46
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1315
+        width: 336
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea2ff04020c61e4fb61727a1db83c73
+      internalID: 1464968241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_47
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 1312
+        width: 336
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b05fcb2619340304b93c2391ddf6a15e
+      internalID: 1264578468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_48
+      rect:
+        serializedVersion: 2
+        x: 2445
+        y: 1312
+        width: 338
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2a9608cf0712b4baf16e778a915dd7
+      internalID: -1130118486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_49
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 1326
+        width: 316
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 399f54d8f93dd1549a7e409888b40e1e
+      internalID: -1633870747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_50
+      rect:
+        serializedVersion: 2
+        x: 3261
+        y: 1326
+        width: 314
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc9790d18e96c44abd0b13288759994
+      internalID: -227600717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_51
+      rect:
+        serializedVersion: 2
+        x: 3663
+        y: 1326
+        width: 316
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2855e3dd929d56d4da5112cbb40fb868
+      internalID: 1604345529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_52
+      rect:
+        serializedVersion: 2
+        x: 4067
+        y: 1326
+        width: 314
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c8021c2711d5be4a8b2121a59d5ee3e
+      internalID: -1720483995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_53
+      rect:
+        serializedVersion: 2
+        x: 4469
+        y: 1326
+        width: 313
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fbdbe8924a7e1e46bc5d654de1d51a0
+      internalID: 1811919033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_54
+      rect:
+        serializedVersion: 2
+        x: 4867
+        y: 1326
+        width: 322
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a05e3ab54c724b74cbf44e306948cffb
+      internalID: 1275216156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_55
+      rect:
+        serializedVersion: 2
+        x: 5272
+        y: 1326
+        width: 319
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b42e7f1c9b4d2ff45b668058fe8af2ba
+      internalID: -63535328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_56
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 877
+        width: 335
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6914275f635fb964bbee66ad1768cd97
+      internalID: -691964058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_57
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 880
+        width: 333
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0158573119bb30c4db0172e09abce09b
+      internalID: 1084745753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_58
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 872
+        width: 333
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36bb5bb55db8e2849b53141b0567d1ef
+      internalID: 895958183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_59
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 875
+        width: 272
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6af0b0e2a3a40194ead304fdf84ecb92
+      internalID: 1049284461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_60
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 872
+        width: 292
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8467213d2c46b224f8e3afb0a400d7f9
+      internalID: -593794365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_61
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 888
+        width: 322
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7003b0e32508e0e4bab06e203e6b3293
+      internalID: -2123188315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_62
+      rect:
+        serializedVersion: 2
+        x: 2447
+        y: 875
+        width: 333
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ed0cb5c32db9540bcfb40d5c25ba6a
+      internalID: -756218635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_63
+      rect:
+        serializedVersion: 2
+        x: 2832
+        y: 872
+        width: 366
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a7bbfed4778fb40ab7b56a077f1091
+      internalID: 1010413264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_64
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 872
+        width: 363
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba777f327c9e9a4d9ae79145126ba83
+      internalID: 1509460377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_65
+      rect:
+        serializedVersion: 2
+        x: 3638
+        y: 872
+        width: 366
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 164b09da60dc2164fab43bdb8463f34a
+      internalID: -1506077688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_66
+      rect:
+        serializedVersion: 2
+        x: 4042
+        y: 872
+        width: 361
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80cffa59203cbd4886d7b2655ab2eeb
+      internalID: -2059905014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_67
+      rect:
+        serializedVersion: 2
+        x: 4447
+        y: 872
+        width: 357
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a56856a9917c4b45ab3213770f197d5
+      internalID: -215307638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_68
+      rect:
+        serializedVersion: 2
+        x: 4898
+        y: 897
+        width: 261
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f45cc6f6effef478f09256f5bfac57
+      internalID: 1390593847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_69
+      rect:
+        serializedVersion: 2
+        x: 5288
+        y: 872
+        width: 283
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9b45ce90a0abc4bb2cf3d92acf5191
+      internalID: 63300660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_70
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 454
+        width: 297
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4942b82866a6c52458a4cf45c4c0057b
+      internalID: -1926606273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_71
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 448
+        width: 361
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 413e1ae536d08974fbf9448a856784ee
+      internalID: -44280468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_72
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 448
+        width: 302
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c65390be9a9c684689b1262862cde0d
+      internalID: -144755422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_73
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 476
+        width: 283
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 574038e2eff58cf468af9aa0a16ee3e9
+      internalID: -2041528805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_74
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 734
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da66407bb9bda840b3893f055d02958
+      internalID: 1641192063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_75
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 622
+        width: 124
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495c4ab758e339b4fa0ccd3ef375edb4
+      internalID: -1535226235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_76
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 699
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533d02c78338c0a4493771f8ab47cbd8
+      internalID: -1159719209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_77
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 465
+        width: 247
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88608177131868347ac988340453283a
+      internalID: -1320774406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_78
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 699
+        width: 58
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd72881d1ccd01140a9548dfc277b731
+      internalID: -1525286796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_79
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 470
+        width: 289
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e3801d456174b4e96d9587f6117572
+      internalID: -1023740114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_80
+      rect:
+        serializedVersion: 2
+        x: 2475
+        y: 459
+        width: 286
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e98d148f244eac40a4383983a4f3e1c
+      internalID: -1629665647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_81
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 704
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ceb5dcee04212458a799be8e3b91d5
+      internalID: -1108469623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_82
+      rect:
+        serializedVersion: 2
+        x: 2904
+        y: 454
+        width: 247
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d2c81bc970ca248aa091d23f628f6f
+      internalID: 1943838767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_83
+      rect:
+        serializedVersion: 2
+        x: 3294
+        y: 451
+        width: 242
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117802812c4502b49b5f5601188a8a34
+      internalID: -908544093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_84
+      rect:
+        serializedVersion: 2
+        x: 3685
+        y: 451
+        width: 269
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ad2badbdd5c10498c6e6d11a2a2196
+      internalID: -1275077593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_85
+      rect:
+        serializedVersion: 2
+        x: 4089
+        y: 451
+        width: 272
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a35e7a35f698dd48bafbd28c711c05b
+      internalID: -1190034451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_86
+      rect:
+        serializedVersion: 2
+        x: 4460
+        y: 443
+        width: 330
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a1da4a029825a409dc1741d6c8815e
+      internalID: -72524842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_87
+      rect:
+        serializedVersion: 2
+        x: 4876
+        y: 443
+        width: 305
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d22a4147338e424189ebd5e5132042c
+      internalID: 1493306767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_88
+      rect:
+        serializedVersion: 2
+        x: 5263
+        y: 443
+        width: 330
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7deb5bf3e9e492947943475fb1f0d7f3
+      internalID: 2053026101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_89
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 666
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dacda472cd29db7478ae04e0e08bf83e
+      internalID: 924899216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_90
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 622
+        width: 38
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1b3fbe2cea9b9d4c92e94364e83ad1b
+      internalID: -1697267763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_91
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 547
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69184fedb7a1e5f4cbc197d3451242f8
+      internalID: 811623469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_92
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 495
+        width: 50
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45d8e7b2bb2728a4187b2a21dbd0abdb
+      internalID: 888668151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_93
+      rect:
+        serializedVersion: 2
+        x: 1859
+        y: 468
+        width: 85
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6c453fc6075bfd4cb44edb9387822f0
+      internalID: -408709162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_94
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 501
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bc0d9bbcbb351b4a9439627c9b3b380
+      internalID: 1146364714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_95
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 19
+        width: 234
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d5377d3b2375a4abbaeec7f5705e31
+      internalID: 1572804017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_96
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 19
+        width: 231
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 352022d335d3c854183b904675147560
+      internalID: -1400012090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_97
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 17
+        width: 220
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7b6bd41965c1948895209dad55a745
+      internalID: -685118235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_98
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 17
+        width: 283
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59062a584de6600418402a3aa0078948
+      internalID: 762587658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_99
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 17
+        width: 278
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad89923f52ad374791108593971cf05
+      internalID: 1750287659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_100
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 36
+        width: 308
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dcbb9b08fdaea948ac4bf09a9348ae4
+      internalID: 1720829935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_101
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 36
+        width: 308
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec125f1b34a387c4b9ac707c3474705c
+      internalID: 681869025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_102
+      rect:
+        serializedVersion: 2
+        x: 2863
+        y: 237
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcb53b9de3ab71d42ba81debef76e40f
+      internalID: 891417277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_103
+      rect:
+        serializedVersion: 2
+        x: 2865
+        y: 47
+        width: 297
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3285eb70c9890b449971a6aad9bc7fef
+      internalID: 535928019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_104
+      rect:
+        serializedVersion: 2
+        x: 2929
+        y: 316
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b2094ba0dced364abc8f51fe0ef0306
+      internalID: -912697471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_105
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 14
+        width: 358
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2925cc8372f834543ab5d4c85c50c174
+      internalID: 297123719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_106
+      rect:
+        serializedVersion: 2
+        x: 3635
+        y: 14
+        width: 366
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d21632e1bcfd3468b0a3752f2e7d6d
+      internalID: 1062693469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_107
+      rect:
+        serializedVersion: 2
+        x: 4037
+        y: 14
+        width: 368
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa106927177f42c4bb0aba7a79e24073
+      internalID: 1355301259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_108
+      rect:
+        serializedVersion: 2
+        x: 4447
+        y: 17
+        width: 360
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7602a8692414f6429324ab383af0cf7
+      internalID: 252815461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_109
+      rect:
+        serializedVersion: 2
+        x: 4856
+        y: 17
+        width: 347
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 079e464917a8867419fe2d68dff32d9f
+      internalID: -1409671471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_110
+      rect:
+        serializedVersion: 2
+        x: 5261
+        y: 17
+        width: 338
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31838a1b4fdaac34ca76bf450f7882b0
+      internalID: 186526847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_111
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 215
+        width: 68
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae4ba05d2f667847864d38ae9e734aa
+      internalID: 2005854078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_112
+      rect:
+        serializedVersion: 2
+        x: 3124
+        y: 138
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2d4e2f58281ec4a831dacbc91b5b16
+      internalID: 781099751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: High-quality materials_113
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 39
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cc5bbb495f61e24ca2286308d293865
+      internalID: -2129915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      High-quality materials_0: 478502024
+      High-quality materials_1: 549941725
+      High-quality materials_10: -2101862745
+      High-quality materials_100: 1720829935
+      High-quality materials_101: 681869025
+      High-quality materials_102: 891417277
+      High-quality materials_103: 535928019
+      High-quality materials_104: -912697471
+      High-quality materials_105: 297123719
+      High-quality materials_106: 1062693469
+      High-quality materials_107: 1355301259
+      High-quality materials_108: 252815461
+      High-quality materials_109: -1409671471
+      High-quality materials_11: 560582502
+      High-quality materials_110: 186526847
+      High-quality materials_111: 2005854078
+      High-quality materials_112: 781099751
+      High-quality materials_113: -2129915
+      High-quality materials_12: -1632692548
+      High-quality materials_13: 1516795572
+      High-quality materials_14: -1631492822
+      High-quality materials_15: -821300339
+      High-quality materials_16: 730108554
+      High-quality materials_17: 48880400
+      High-quality materials_18: 916996410
+      High-quality materials_19: -1212283649
+      High-quality materials_2: -1733874383
+      High-quality materials_20: 1600744504
+      High-quality materials_21: 517121439
+      High-quality materials_22: -853960427
+      High-quality materials_23: -1421451465
+      High-quality materials_24: -1574882263
+      High-quality materials_25: -1553163875
+      High-quality materials_26: 1264500470
+      High-quality materials_27: 1681281214
+      High-quality materials_28: -1118951220
+      High-quality materials_29: -1414712729
+      High-quality materials_3: 624982735
+      High-quality materials_30: 25653452
+      High-quality materials_31: 1282164429
+      High-quality materials_32: -2023328503
+      High-quality materials_33: -673190529
+      High-quality materials_34: -680037759
+      High-quality materials_35: -807227700
+      High-quality materials_36: 757218545
+      High-quality materials_37: -947283899
+      High-quality materials_38: 1984414338
+      High-quality materials_39: -876486358
+      High-quality materials_4: 167992318
+      High-quality materials_40: 152502050
+      High-quality materials_41: 2039352046
+      High-quality materials_42: 1503841146
+      High-quality materials_43: 2052388402
+      High-quality materials_44: -516496177
+      High-quality materials_45: -523622584
+      High-quality materials_46: 1464968241
+      High-quality materials_47: 1264578468
+      High-quality materials_48: -1130118486
+      High-quality materials_49: -1633870747
+      High-quality materials_5: -675911608
+      High-quality materials_50: -227600717
+      High-quality materials_51: 1604345529
+      High-quality materials_52: -1720483995
+      High-quality materials_53: 1811919033
+      High-quality materials_54: 1275216156
+      High-quality materials_55: -63535328
+      High-quality materials_56: -691964058
+      High-quality materials_57: 1084745753
+      High-quality materials_58: 895958183
+      High-quality materials_59: 1049284461
+      High-quality materials_6: -1786494700
+      High-quality materials_60: -593794365
+      High-quality materials_61: -2123188315
+      High-quality materials_62: -756218635
+      High-quality materials_63: 1010413264
+      High-quality materials_64: 1509460377
+      High-quality materials_65: -1506077688
+      High-quality materials_66: -2059905014
+      High-quality materials_67: -215307638
+      High-quality materials_68: 1390593847
+      High-quality materials_69: 63300660
+      High-quality materials_7: 1780970857
+      High-quality materials_70: -1926606273
+      High-quality materials_71: -44280468
+      High-quality materials_72: -144755422
+      High-quality materials_73: -2041528805
+      High-quality materials_74: 1641192063
+      High-quality materials_75: -1535226235
+      High-quality materials_76: -1159719209
+      High-quality materials_77: -1320774406
+      High-quality materials_78: -1525286796
+      High-quality materials_79: -1023740114
+      High-quality materials_8: 1340926098
+      High-quality materials_80: -1629665647
+      High-quality materials_81: -1108469623
+      High-quality materials_82: 1943838767
+      High-quality materials_83: -908544093
+      High-quality materials_84: -1275077593
+      High-quality materials_85: -1190034451
+      High-quality materials_86: -72524842
+      High-quality materials_87: 1493306767
+      High-quality materials_88: 2053026101
+      High-quality materials_89: 924899216
+      High-quality materials_9: 20171289
+      High-quality materials_90: -1697267763
+      High-quality materials_91: 811623469
+      High-quality materials_92: 888668151
+      High-quality materials_93: -408709162
+      High-quality materials_94: 1146364714
+      High-quality materials_95: 1572804017
+      High-quality materials_96: -1400012090
+      High-quality materials_97: -685118235
+      High-quality materials_98: 762587658
+      High-quality materials_99: 1750287659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

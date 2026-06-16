@@ -1,0 +1,5 @@
+demo/**/*.resS filter=lfs diff=lfs merge=lfs -text
+demo/**/*.resource filter=lfs diff=lfs merge=lfs -text
+demo/**/*.assets filter=lfs diff=lfs merge=lfs -text
+demo/**/*.dll filter=lfs diff=lfs merge=lfs -text
+demo/**/*.exe filter=lfs diff=lfs merge=lfs -text

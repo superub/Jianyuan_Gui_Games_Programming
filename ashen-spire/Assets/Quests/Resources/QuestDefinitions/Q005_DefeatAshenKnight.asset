@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d06a2eb7f7b4d8a8c65d6059d3c2f41, type: 3}
+  m_Name: Q005_DefeatAshenKnight
+  m_EditorClassIdentifier: 
+  questId: q005_defeat_ashen_knight
+  title: End the Ashen Knight
+  summary: When you are ready, head into the depths of the village and defeat the Ashen Knight. Check your equipment, skills, and supplies before the fight, and remember to save at the statue.
+  autoStart: 0
+  prerequisiteQuestIds:
+  - q004_merchant_intel
+  objectives:
+  - objectiveType: 3
+    targetId: fallen_knight
+    description: Defeat the Ashen Knight deep within the village
+    requiredAmount: 1
+  ashEssenceReward: 120
+  rewardItems: []

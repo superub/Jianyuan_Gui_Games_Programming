@@ -10,5 +10,10 @@ public enum PlayerState
     Dead,
     DoubleJump,
     WallSlide,
-    Landing
+    Landing,
+    Block,
+    Parry,
+    ChargeAttack,
+    SwordWave,
+    Ultimate
 }

@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 060042b34b2995c49b8c243d1aaeaaf4
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1809
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Buildup and explosion_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 4227
+        width: 637
+        height: 1080
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8fa877e9b7347945894d44671347064
+      internalID: 474150147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_1
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 4227
+        width: 602
+        height: 1074
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3704a74945c0c643994880b3f94045e
+      internalID: -384989894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_2
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 4227
+        width: 554
+        height: 1074
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f7e83ed0c3a6649bd85307753d987a
+      internalID: 446392801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_3
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 4224
+        width: 424
+        height: 1093
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6808f7e1035c8004dbf3911511984e85
+      internalID: 323696654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_4
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2842
+        width: 421
+        height: 1150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da31acb38eb4bb345aa10e3b00c11ce5
+      internalID: -1428646040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_5
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 2942
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a08b1cd14f3afd45a258b33ed6dce99
+      internalID: -561521012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_6
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 2842
+        width: 410
+        height: 1150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802549044e7d5d24b93d403a7fb72b9b
+      internalID: -2107237972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_7
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 2842
+        width: 383
+        height: 1142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b449647ba363e544c94bad6c512f9c13
+      internalID: 686223516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_8
+      rect:
+        serializedVersion: 2
+        x: 2408
+        y: 2842
+        width: 359
+        height: 1142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde65fdb6bf2d064d9ac9fdee0718c97
+      internalID: -1761154046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1458
+        width: 337
+        height: 1147
+      alignment: 9
+      pivot: {x: 0.5, y: 0.33}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b1720197c2931f4c8cd33fcca213841
+      internalID: -1895886212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_10
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1455
+        width: 367
+        height: 1247
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ecfef2f360266246b3e7da1c7f12369
+      internalID: -788174023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_11
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1455
+        width: 367
+        height: 1244
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf362560f9cd70e4ebfc239089679134
+      internalID: -1236572514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_12
+      rect:
+        serializedVersion: 2
+        x: 2403
+        y: 1455
+        width: 369
+        height: 1244
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d24299c967e5145a47b2f77ca5ca2f
+      internalID: -805248067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 67
+        width: 386
+        height: 1253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a84fafa479280a4aab33f02c1816951
+      internalID: 1855064734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_14
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 70
+        width: 411
+        height: 1248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec80594fa8b015d45aa303a46ec8e224
+      internalID: 230897203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_15
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1115
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edab5b2b7323e6e498ddd02d5dc9de22
+      internalID: -301828623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_16
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 934
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 581c70e2b4f9a154d9d199cbd8053145
+      internalID: -1072224610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_17
+      rect:
+        serializedVersion: 2
+        x: 2597
+        y: 939
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f819ad1eb7c91024db1527466e4b8787
+      internalID: 1720205767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_18
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 891
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82aebe34334357b49b6a93bf1f826b4c
+      internalID: 1815376127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_19
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 923
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6185adb97973c64e8dcb317d09423fe
+      internalID: -1651826544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_20
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 67
+        width: 589
+        height: 1245
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb943909a4f3fe4284241449409ae87
+      internalID: -422401398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_21
+      rect:
+        serializedVersion: 2
+        x: 2786
+        y: 899
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd7ccc29a2e2854da5c9d7591b4fa8a
+      internalID: 1139048426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_22
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 864
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22af5571a3b649948abd3967e6e1e8bb
+      internalID: 1240562790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_23
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 796
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e1a4aef59546644ad6dd5b3f99056d
+      internalID: -1258486841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_24
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 804
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e89acafe89138ac47bf7052cb16c7568
+      internalID: -1994955146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_25
+      rect:
+        serializedVersion: 2
+        x: 2637
+        y: 783
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9815b5763ac847f4dae2de86950c2f35
+      internalID: 1260352526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_26
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 769
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd616626e15ed7740b72ad34489cf6a4
+      internalID: -531792778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buildup and explosion_27
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 62
+        width: 585
+        height: 1243
+      alignment: 9
+      pivot: {x: 0.5, y: 0.31}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2db05182e6c2224cbe19508ed8643b3
+      internalID: -1455880049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Buildup and explosion_0: 474150147
+      Buildup and explosion_1: -384989894
+      Buildup and explosion_10: -788174023
+      Buildup and explosion_11: -1236572514
+      Buildup and explosion_12: -805248067
+      Buildup and explosion_13: 1855064734
+      Buildup and explosion_14: 230897203
+      Buildup and explosion_15: -301828623
+      Buildup and explosion_16: -1072224610
+      Buildup and explosion_17: 1720205767
+      Buildup and explosion_18: 1815376127
+      Buildup and explosion_19: -1651826544
+      Buildup and explosion_2: 446392801
+      Buildup and explosion_20: -422401398
+      Buildup and explosion_21: 1139048426
+      Buildup and explosion_22: 1240562790
+      Buildup and explosion_23: -1258486841
+      Buildup and explosion_24: -1994955146
+      Buildup and explosion_25: 1260352526
+      Buildup and explosion_26: -531792778
+      Buildup and explosion_27: -1455880049
+      Buildup and explosion_3: 323696654
+      Buildup and explosion_4: -1428646040
+      Buildup and explosion_5: -561521012
+      Buildup and explosion_6: -2107237972
+      Buildup and explosion_7: 686223516
+      Buildup and explosion_8: -1761154046
+      Buildup and explosion_9: -1895886212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

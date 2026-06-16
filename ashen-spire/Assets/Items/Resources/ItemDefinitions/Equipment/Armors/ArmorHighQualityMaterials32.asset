@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64613fc3668acc4c9bcce48217a819b, type: 3}
+  m_Name: ArmorHighQualityMaterials32
+  m_EditorClassIdentifier: 
+  itemId: The Armor of the Golden Knight
+  displayName: The Armor of the Golden Knight
+  description: 
+  itemType: 6
+  icon: {fileID: -2023328503, guid: 86ad7af2c67ceef4bbfc98c67788b77b, type: 3}
+  materialType: 0
+  consumableType: 0
+  stackable: 0
+  maxStack: 1
+  currencyType: 0
+  currencyValuePerItem: 1
+  weaponAttackBonus: 0
+  defenseBonus: 4
+  maxHealthBonus: 3
+  maxManaBonus: 0
+  maxStaminaBonus: 0
+  poiseBonus: 10
+  agilityBonus: 0
+  weaponElement: 0
+  elementDuration: 4
+  frostSlowMultiplier: 0.55
+  burnDamagePerTick: 1
+  burnTickInterval: 1
+  poisonDamagePerTick: 1
+  poisonTickInterval: 1.2

@@ -1,52 +1,53 @@
 # Ground Tile Demo
 
-这个文件夹里的 `GroundTile_*.png` 是从 `Assets/Art/Generated/ground_chroma.png` 切出来的瓦片演示图。
+The `GroundTile_*.png` files in this folder are demo tiles sliced from `Assets/Art/Generated/ground_chroma.png`.
 
-它们是单独的练习资源，不会改动你现在的主地图和已有玩法代码。
+They are standalone practice assets and do not modify the current main map or gameplay code.
 
-## 最省事的做法
+## Easiest Setup
 
-回到 Unity，等脚本编译完成后，直接点击：
+Return to Unity, wait for scripts to finish compiling, then click:
 
-- `Tools > Ground Tile Demo > Prepare Demo Assets`
+`Tools > Ashen Spire > Ground Tiles > Create Demo Tiles`
 
-这一步会自动帮你完成：
+This automatically:
 
-- 把所有 `GroundTile_*.png` 设为 `Sprite (2D and UI)`
-- `Sprite Mode = Single`
-- `Pixels Per Unit = 32`
-- `Filter Mode = Point`
-- `Compression = None`
-- 自动生成对应的 `Tile` 资源到 `Assets/Tilemaps/GroundTileDemo/Tiles`
+- Sets all `GroundTile_*.png` files to `Sprite (2D and UI)`.
+- Sets `Pixels Per Unit` to `16`.
+- Sets `Filter Mode` to `Point`.
+- Disables compression.
+- Generates matching `Tile` assets in `Assets/Tilemaps/GroundTileDemo/Tiles`.
 
-如果你想直接看一个独立示例场景，再点：
+If you want to view a standalone sample scene, click:
 
-- `Tools > Ground Tile Demo > Create Demo Scene`
+`Tools > Ashen Spire > Ground Tiles > Create Demo Scene`
 
-它会额外创建：
+It additionally creates:
 
-- `Assets/Scenes/TilemapDemo.unity`
+`Assets/Scenes/GroundTileDemo.unity`
 
-并在里面自动放一个 `Grid`、一个 `Tilemap`，再刷一小段演示地面。
+The scene contains a `Grid`, a `Tilemap`, and a short painted ground sample.
 
-## 如果你想手动演示 Tile Palette
+## Manual Tile Palette Practice
 
-1. 打开 `Window > 2D > Tile Palette`
-2. 新建一个 Palette，比如 `GroundDemoPalette`
-3. 把 `Assets/Tilemaps/GroundTileDemo/Tiles` 里的 Tile 资源拖进去
-4. 新建一个 `Grid`
-5. 在 `Hierarchy` 右键：
-   `2D Object > Tilemap > Rectangular`
-6. 选中 Tilemap，用 Tile Palette 像画笔一样刷地面
+1. Open `Window > 2D > Tile Palette`.
+2. Create a new palette, for example `GroundDemoPalette`.
+3. Drag the Tile assets from `Assets/Tilemaps/GroundTileDemo/Tiles` into the palette.
+4. Create a new `Grid`.
+5. In the `Hierarchy`, right-click:
 
-## 适合你先练的几种刷法
+`2D Object > Tilemap > Rectangular`
 
-- 铺一条平地
-- 做一个小台阶
-- 做一个高低差平台
-- 混用不同地砖，减少重复感
+6. Select the Tilemap and paint ground with the Tile Palette like a brush.
 
-## 正式做地图时的建议
+## Suggested Practice
 
-- `Ground` 适合用 Tilemap 铺
-- 柱子、圣像、箱子、墓碑这类物件更适合单独放 Sprite
+- Paint a flat road.
+- Build a small step.
+- Build a platform with height variation.
+- Mix different ground tiles to reduce repetition.
+
+## Production Map Tips
+
+- `Ground` works well as a Tilemap.
+- Props such as pillars, statues, chests, and gravestones are usually better as separate Sprites.

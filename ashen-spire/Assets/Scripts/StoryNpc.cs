@@ -17,7 +17,10 @@ public class StoryNpc : MonoBehaviour
     [Header("Visual")]
     public Vector3 labelWorldOffset = new Vector3(0f, 1.35f, 0f);
     public Vector2 dialogueBoxSize = new Vector2(640f, 150f);
+    public float dialogueUiScale = 1.6f;
     public bool facePlayer = true;
+    public bool spriteFacesRight = false;
+    public bool deferToAttachedServices = true;
 
     [Header("Debug")]
     public bool alwaysShowDebugGizmos = true;
@@ -30,6 +33,8 @@ public class StoryNpc : MonoBehaviour
     private GUIStyle nameStyle;
     private GUIStyle promptStyle;
     private GUIStyle dialogueStyle;
+    private float activeUiScale = 1f;
+    private float styleUiScale = -1f;
 
     public bool IsTalking => activeNpc == this && currentLineIndex >= 0;
 
@@ -47,6 +52,21 @@ public class StoryNpc : MonoBehaviour
         }
 
         bool isInRange = IsPlayerInRange();
+
+        if (deferToAttachedServices && HasAttachedService())
+        {
+            if (IsTalking)
+            {
+                CloseDialogue();
+            }
+
+            if (isInRange && facePlayer)
+            {
+                FacePlayer();
+            }
+
+            return;
+        }
 
         if (!isInRange && IsTalking)
         {
@@ -90,6 +110,7 @@ public class StoryNpc : MonoBehaviour
             return;
         }
 
+        activeUiScale = GetEffectiveUiScale();
         EnsureStyles();
 
         Vector3 screenWorldPosition = transform.position + labelWorldOffset;
@@ -97,12 +118,12 @@ public class StoryNpc : MonoBehaviour
 
         if (screenPosition.z > 0f)
         {
-            Rect nameRect = new Rect(screenPosition.x - 90f, Screen.height - screenPosition.y - 34f, 180f, 26f);
+            Rect nameRect = new Rect(screenPosition.x - S(100f), Screen.height - screenPosition.y - S(42f), S(200f), S(30f));
             GUI.Label(nameRect, npcName, nameStyle);
 
-            if (IsPlayerInRange() && !IsTalking)
+            if (IsPlayerInRange() && !IsTalking && (!deferToAttachedServices || !HasAttachedService()))
             {
-                Rect promptRect = new Rect(screenPosition.x - 80f, Screen.height - screenPosition.y - 10f, 160f, 24f);
+                Rect promptRect = new Rect(screenPosition.x - S(100f), Screen.height - screenPosition.y - S(10f), S(200f), S(28f));
                 GUI.Label(promptRect, $"[{interactKey}] {interactionVerb}", promptStyle);
             }
         }
@@ -112,14 +133,14 @@ public class StoryNpc : MonoBehaviour
             return;
         }
 
-        float width = dialogueBoxSize.x;
-        float height = dialogueBoxSize.y;
-        Rect boxRect = new Rect((Screen.width - width) * 0.5f, Screen.height - height - 32f, width, height);
+        float width = Mathf.Min(dialogueBoxSize.x * activeUiScale, Screen.width - 64f);
+        float height = Mathf.Min(dialogueBoxSize.y * activeUiScale, Screen.height - 96f);
+        Rect boxRect = new Rect((Screen.width - width) * 0.5f, Screen.height - height - S(32f), width, height);
         GUI.Box(boxRect, string.Empty);
 
-        Rect titleRect = new Rect(boxRect.x + 16f, boxRect.y + 12f, boxRect.width - 32f, 24f);
-        Rect bodyRect = new Rect(boxRect.x + 16f, boxRect.y + 42f, boxRect.width - 32f, boxRect.height - 72f);
-        Rect hintRect = new Rect(boxRect.x + 16f, boxRect.yMax - 28f, boxRect.width - 32f, 18f);
+        Rect titleRect = new Rect(boxRect.x + S(16f), boxRect.y + S(12f), boxRect.width - S(32f), S(30f));
+        Rect bodyRect = new Rect(boxRect.x + S(16f), boxRect.y + S(52f), boxRect.width - S(32f), boxRect.height - S(104f));
+        Rect hintRect = new Rect(boxRect.x + S(16f), boxRect.yMax - S(34f), boxRect.width - S(32f), S(22f));
 
         GUI.Label(titleRect, $"{npcName} - {role}", nameStyle);
         GUI.Label(bodyRect, dialogueLines[currentLineIndex], dialogueStyle);
@@ -166,6 +187,20 @@ public class StoryNpc : MonoBehaviour
         return Vector2.Distance(transform.position, player.position) <= interactionRadius;
     }
 
+    private bool HasAttachedService()
+    {
+        MonoBehaviour[] behaviours = GetComponents<MonoBehaviour>();
+        foreach (MonoBehaviour behaviour in behaviours)
+        {
+            if (behaviour != null && behaviour != this && behaviour is IPlayerInteractable)
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     private void FindPlayer()
     {
         PlayerMovement playerMovement = FindObjectOfType<PlayerMovement>();
@@ -179,43 +214,53 @@ public class StoryNpc : MonoBehaviour
             return;
         }
 
-        Vector3 scale = transform.localScale;
-        if (player.position.x < transform.position.x)
+        float deltaX = player.position.x - transform.position.x;
+        if (Mathf.Abs(deltaX) < 0.02f)
         {
-            scale.x = -Mathf.Abs(scale.x);
-        }
-        else
-        {
-            scale.x = Mathf.Abs(scale.x);
+            return;
         }
 
+        bool playerIsOnRight = deltaX > 0f;
+        float facingScaleSign = playerIsOnRight == spriteFacesRight ? 1f : -1f;
+        Vector3 scale = transform.localScale;
+        scale.x = Mathf.Abs(scale.x) * facingScaleSign;
         transform.localScale = scale;
     }
 
     private void EnsureStyles()
     {
-        if (nameStyle == null)
+        if (nameStyle == null || !Mathf.Approximately(styleUiScale, activeUiScale))
         {
+            styleUiScale = activeUiScale;
             nameStyle = new GUIStyle(GUI.skin.label);
             nameStyle.alignment = TextAnchor.MiddleCenter;
             nameStyle.fontStyle = FontStyle.Bold;
+            nameStyle.fontSize = Mathf.RoundToInt(14 * activeUiScale);
             nameStyle.normal.textColor = Color.white;
-        }
 
-        if (promptStyle == null)
-        {
             promptStyle = new GUIStyle(GUI.skin.label);
             promptStyle.alignment = TextAnchor.MiddleCenter;
+            promptStyle.fontSize = Mathf.RoundToInt(12 * activeUiScale);
             promptStyle.normal.textColor = new Color(0.92f, 0.92f, 0.78f);
-        }
 
-        if (dialogueStyle == null)
-        {
             dialogueStyle = new GUIStyle(GUI.skin.label);
             dialogueStyle.wordWrap = true;
-            dialogueStyle.fontSize = 16;
+            dialogueStyle.fontSize = Mathf.RoundToInt(16 * activeUiScale);
             dialogueStyle.normal.textColor = Color.white;
         }
+    }
+
+    private float GetEffectiveUiScale()
+    {
+        float desiredScale = Mathf.Max(1f, dialogueUiScale);
+        float maxWidthScale = (Screen.width - 64f) / Mathf.Max(1f, dialogueBoxSize.x);
+        float maxHeightScale = (Screen.height - 96f) / Mathf.Max(1f, dialogueBoxSize.y);
+        return Mathf.Max(1f, Mathf.Min(desiredScale, maxWidthScale, maxHeightScale));
+    }
+
+    private float S(float value)
+    {
+        return value * activeUiScale;
     }
 
     private void OnDrawGizmos()

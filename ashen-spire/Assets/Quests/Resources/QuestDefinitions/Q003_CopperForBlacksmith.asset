@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d06a2eb7f7b4d8a8c65d6059d3c2f41, type: 3}
+  m_Name: Q003_CopperForBlacksmith
+  m_EditorClassIdentifier: 
+  questId: q003_copper_for_blacksmith
+  title: Copper for the Blacksmith
+  summary: Blacksmith Wulf needs copper ore to repair old weapons. Leave the chapel, head right, strike the copper nodes, and collect the ore they drop.
+  autoStart: 0
+  prerequisiteQuestIds:
+  - q002_clear_outskirts
+  objectives:
+  - objectiveType: 2
+    targetId: copper_ore
+    description: Go right, gather copper ore, and bring it back
+    requiredAmount: 3
+  ashEssenceReward: 35
+  rewardItems: []

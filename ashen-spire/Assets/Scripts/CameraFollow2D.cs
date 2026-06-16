@@ -8,6 +8,9 @@ public class CameraFollow2D : MonoBehaviour
     public bool snapOnStart = true;
     public CameraRoom2D currentRoom;
     public float roomTransitionDuration = 0.45f;
+    public bool autoFindTarget = true;
+    public bool autoSelectRoomOnStart = true;
+    public bool autoSelectRoomWhenTargetLeavesRoom = true;
 
     private Camera targetCamera;
     private bool isRoomTransitioning;
@@ -28,6 +31,17 @@ public class CameraFollow2D : MonoBehaviour
 
     private void Start()
     {
+        EnsureTarget();
+
+        if (target != null && autoSelectRoomOnStart)
+        {
+            CameraRoom2D targetRoom = FindRoomContainingTarget();
+            if (targetRoom != null)
+            {
+                currentRoom = targetRoom;
+            }
+        }
+
         if (target != null && snapOnStart)
         {
             Vector3 snappedPosition = GetDesiredCameraPosition();
@@ -37,9 +51,20 @@ public class CameraFollow2D : MonoBehaviour
 
     private void LateUpdate()
     {
+        EnsureTarget();
+
         if (target == null)
         {
             return;
+        }
+
+        if (autoSelectRoomWhenTargetLeavesRoom && !IsTargetInsideCurrentRoom())
+        {
+            CameraRoom2D targetRoom = FindRoomContainingTarget();
+            if (targetRoom != null)
+            {
+                SetCurrentRoom(targetRoom, true);
+            }
         }
 
         if (isRoomTransitioning)
@@ -96,6 +121,60 @@ public class CameraFollow2D : MonoBehaviour
     private Vector3 GetDesiredCameraPosition()
     {
         return target.position + followOffset;
+    }
+
+    private void EnsureTarget()
+    {
+        if (!autoFindTarget || target != null)
+        {
+            return;
+        }
+
+        PlayerMovement player = FindObjectOfType<PlayerMovement>();
+        if (player != null)
+        {
+            target = player.transform;
+        }
+    }
+
+    private bool IsTargetInsideCurrentRoom()
+    {
+        return currentRoom == null || target == null || currentRoom.WorldRect.Contains(target.position);
+    }
+
+    private CameraRoom2D FindRoomContainingTarget()
+    {
+        if (target == null)
+        {
+            return null;
+        }
+
+        CameraRoom2D[] rooms = FindObjectsOfType<CameraRoom2D>();
+        CameraRoom2D closestRoom = null;
+        float closestDistance = float.PositiveInfinity;
+
+        foreach (CameraRoom2D room in rooms)
+        {
+            if (room == null)
+            {
+                continue;
+            }
+
+            Rect roomRect = room.WorldRect;
+            if (!roomRect.Contains(target.position))
+            {
+                continue;
+            }
+
+            float distance = Vector2.SqrMagnitude((Vector2)target.position - roomRect.center);
+            if (distance < closestDistance)
+            {
+                closestDistance = distance;
+                closestRoom = room;
+            }
+        }
+
+        return closestRoom;
     }
 
     private Vector3 ClampToCurrentRoom(Vector3 desiredPosition)

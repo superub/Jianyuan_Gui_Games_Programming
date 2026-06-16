@@ -139,7 +139,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &8742539
 RectTransform:
   m_ObjectHideFlags: 0
@@ -217,7 +217,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &44298040
 RectTransform:
   m_ObjectHideFlags: 0
@@ -819,7 +819,34 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   gameplaySceneName: MainWorld
+  openingCg: {fileID: 2800000, guid: 8e40fec7115200443ba7d37128789829, type: 3}
+  playOpeningCgForNewGame: 1
   howToPlayPanel: {fileID: 1005308745}
+  useBakedMainUiButtons: 1
+  showBakedButtonHoverEffects: 1
+  showBakedButtonDebugBounds: 0
+  showBakedButtonSceneBounds: 0
+  bakedMainUiRect: {fileID: 2138293960}
+  bakedButtonCenterX: 0.5
+  bakedButtonWidth: 0.18
+  bakedButtonHeight: 0.052
+  startButtonYFromTop: 0.53
+  continueButtonYFromTop: 0.61
+  settingsButtonYFromTop: 0.69
+  exitButtonYFromTop: 0.7725
+  showSaveSlots: 0
+  saveSlotPanelRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 580
+    height: 360
+  settingsPanelRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 620
+    height: 390
 --- !u!4 &526548517
 Transform:
   m_ObjectHideFlags: 0
@@ -852,7 +879,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &604362536
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1246,7 +1273,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &964529330
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1321,7 +1348,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &969039560
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1522,7 +1549,7 @@ MonoBehaviour:
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 84
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -1555,7 +1582,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1045749997
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2042,7 +2069,7 @@ MonoBehaviour:
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 42
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -2517,7 +2544,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1821328715
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2801,7 +2828,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1975884728
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3118,16 +3145,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.08, g: 0.08, b: 0.12, a: 1}
-  m_RaycastTarget: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 43d6500c1149f96489a1c33b438e7512, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

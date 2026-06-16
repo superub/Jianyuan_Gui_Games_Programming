@@ -1,6 +1,5 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Animator))]
 [RequireComponent(typeof(SimpleEnemy))]
 public class EnemyAnimatorSync : MonoBehaviour
 {
@@ -14,12 +13,17 @@ public class EnemyAnimatorSync : MonoBehaviour
 
     private void Awake()
     {
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>();
         enemy = GetComponent<SimpleEnemy>();
         rb = GetComponent<Rigidbody2D>();
     }
 
-    private void Update()
+    private void LateUpdate()
+    {
+        SyncAnimator(false);
+    }
+
+    public void SyncAnimator(bool forceEvaluate = true)
     {
         if (animator == null || enemy == null)
         {
@@ -30,5 +34,10 @@ public class EnemyAnimatorSync : MonoBehaviour
         animator.SetInteger(StateIdHash, (int)enemy.CurrentState);
         animator.SetFloat(SpeedXHash, speedX);
         animator.SetBool(HasSightHash, enemy.HasSightOnPlayer);
+
+        if (forceEvaluate)
+        {
+            animator.Update(0f);
+        }
     }
 }

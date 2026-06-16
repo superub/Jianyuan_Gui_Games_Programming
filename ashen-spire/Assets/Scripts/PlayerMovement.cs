@@ -11,6 +11,11 @@ public class PlayerMovement : MonoBehaviour
     public float jumpForce = 12f;
     public int maxJumpCount = 2;
 
+    [Header("Resource Costs")]
+    public float jumpStaminaCost = 12f;
+    public float doubleJumpStaminaCost = 18f;
+    public float dashStaminaCost = 25f;
+
     [Header("Dash")]
     public float dashSpeed = 11f;
     public float dashDuration = 0.18f;
@@ -40,6 +45,9 @@ public class PlayerMovement : MonoBehaviour
     public float landingStateDuration = 0.08f;
     public float landingTriggerVelocity = -6f;
 
+    [Header("Combat Movement")]
+    [Range(0f, 1f)] public float attackMoveSpeedMultiplier = 0.5f;
+
     private Rigidbody2D rb;
     private CapsuleCollider2D capsuleCollider;
     private float moveInput;
@@ -60,6 +68,11 @@ public class PlayerMovement : MonoBehaviour
     private bool usedDoubleJumpThisAir;
     private float wallJumpInputLockUntil;
     private float landingStateUntil;
+    private PlayerProgression playerProgression;
+    private PlayerResources playerResources;
+    private bool dashUnlocked;
+    private bool doubleJumpUnlocked;
+    private float progressionMoveSpeedBonus;
 
     public event Action<PlayerState> StateChanged;
 
@@ -70,16 +83,20 @@ public class PlayerMovement : MonoBehaviour
     public PlayerState CurrentState => currentState;
     public bool IsDead => currentState == PlayerState.Dead;
     public bool IsWallSliding => isWallSliding;
-    public bool CanAcceptMoveInput => !IsLockedIn(PlayerState.Hurt) && !IsDead;
-    public bool CanAttack => !IsDead && !IsLockedIn(PlayerState.Attack) && !IsLockedIn(PlayerState.Hurt) && !IsDashing;
-    public bool CanJump => !IsDead && !IsLockedIn(PlayerState.Attack) && !IsLockedIn(PlayerState.Hurt) && !isDashing;
-    public bool CanDash => !IsDead && !IsLockedIn(PlayerState.Attack) && !IsLockedIn(PlayerState.Hurt) && !isDashing;
+    public bool DashUnlocked => dashUnlocked;
+    public bool DoubleJumpUnlocked => doubleJumpUnlocked;
+    public bool CanAcceptMoveInput => !IsDead && !IsMovementLocked();
+    public bool CanAttack => CanStartCombatAction();
+    public bool CanJump => !IsDead && !IsMovementLocked() && !isDashing;
+    public bool CanDash => dashUnlocked && !IsDead && !IsMovementLocked() && !isDashing;
 
     private void Awake()
     {
         EnsureGroundProbeReference();
         rb = GetComponent<Rigidbody2D>();
         capsuleCollider = GetComponent<CapsuleCollider2D>();
+        playerProgression = PlayerProgression.GetOrAdd(gameObject);
+        playerResources = PlayerResources.GetOrAdd(gameObject);
         defaultGravityScale = rb.gravityScale;
         SetState(PlayerState.Idle);
     }
@@ -103,7 +120,7 @@ public class PlayerMovement : MonoBehaviour
         UpdateStateLock();
 
         float rawMoveInput = Time.time < wallJumpInputLockUntil ? 0f : Input.GetAxisRaw("Horizontal");
-        moveInput = CanAcceptMoveInput ? rawMoveInput : 0f;
+        moveInput = CanAcceptMoveInput || CanMoveDuringAttackLock() ? rawMoveInput : 0f;
         UpdateWallState(rawMoveInput);
 
         if (IsDead)
@@ -150,7 +167,16 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
-        float horizontalVelocity = CanAcceptMoveInput ? moveInput * moveSpeed : 0f;
+        float horizontalVelocity = 0f;
+        if (CanAcceptMoveInput)
+        {
+            horizontalVelocity = moveInput * GetCurrentMoveSpeed();
+        }
+        else if (CanMoveDuringAttackLock())
+        {
+            horizontalVelocity = moveInput * GetCurrentMoveSpeed() * Mathf.Clamp01(attackMoveSpeedMultiplier);
+        }
+
         rb.velocity = new Vector2(horizontalVelocity, rb.velocity.y);
     }
 
@@ -173,14 +199,15 @@ public class PlayerMovement : MonoBehaviour
 
     private void TryJump()
     {
-        if (!CanJump || maxJumpCount <= 0)
+        int allowedJumpCount = GetAllowedJumpCount();
+        if (!CanJump || allowedJumpCount <= 0)
         {
             return;
         }
 
         if (isWallSliding)
         {
-            if (jumpsUsed >= maxJumpCount)
+            if (jumpsUsed >= allowedJumpCount)
             {
                 return;
             }
@@ -194,12 +221,18 @@ public class PlayerMovement : MonoBehaviour
             jumpsUsed = 0;
         }
 
-        if (jumpsUsed >= maxJumpCount)
+        if (jumpsUsed >= allowedJumpCount)
         {
             return;
         }
 
         bool isExtraJump = !isGrounded && jumpsUsed > 0;
+        float staminaCost = isExtraJump ? doubleJumpStaminaCost : jumpStaminaCost;
+        if (!TrySpendStamina(staminaCost))
+        {
+            return;
+        }
+
         jumpsUsed++;
         if (isExtraJump)
         {
@@ -215,6 +248,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void PerformWallJump()
     {
+        if (!TrySpendStamina(jumpStaminaCost))
+        {
+            return;
+        }
+
         float jumpDirection;
 
         if (isTouchingWallLeft)
@@ -263,6 +301,11 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
+        if (!TrySpendStamina(dashStaminaCost))
+        {
+            return;
+        }
+
         nextDashTime = Time.time + dashCooldown;
         dashDirection = moveInput != 0f ? Mathf.Sign(moveInput) : (facingRight ? 1f : -1f);
         ClearLandingState();
@@ -289,7 +332,7 @@ public class PlayerMovement : MonoBehaviour
 
     public bool TryStartAttack(float attackDuration)
     {
-        if (!CanAttack)
+        if (!CanStartCombatAction())
         {
             return false;
         }
@@ -298,6 +341,59 @@ public class PlayerMovement : MonoBehaviour
         LockState(PlayerState.Attack, attackDuration);
         RefreshState();
         return true;
+    }
+
+    public bool TryStartCombatState(PlayerState state, float duration)
+    {
+        if (!CanStartCombatAction() || !IsCombatActionState(state))
+        {
+            return false;
+        }
+
+        ClearLandingState();
+        LockState(state, duration);
+        moveInput = 0f;
+        RefreshState();
+        return true;
+    }
+
+    public bool TryStartHoldCombatState(PlayerState state)
+    {
+        if ((!CanStartCombatAction() && !IsLockedIn(PlayerState.Block) && !IsLockedIn(PlayerState.Parry) && !IsLockedIn(PlayerState.ChargeAttack))
+            || !IsCombatActionState(state))
+        {
+            return false;
+        }
+
+        ClearLandingState();
+        hasLockedState = true;
+        lockedState = state;
+        stateLockUntil = float.PositiveInfinity;
+        moveInput = 0f;
+        RefreshState();
+        return true;
+    }
+
+    public void EndHoldCombatState(PlayerState state)
+    {
+        if (!IsLockedIn(state))
+        {
+            return;
+        }
+
+        hasLockedState = false;
+        RefreshState();
+    }
+
+    public void SetAbilityUnlocks(bool canDash, bool canDoubleJump)
+    {
+        dashUnlocked = canDash;
+        doubleJumpUnlocked = canDoubleJump;
+    }
+
+    public void SetProgressionMoveSpeedBonus(float moveSpeedBonus)
+    {
+        progressionMoveSpeedBonus = Mathf.Max(0f, moveSpeedBonus);
     }
 
     public bool TryStartHurt(float hurtDuration)
@@ -414,6 +510,26 @@ public class PlayerMovement : MonoBehaviour
         groundProbe.isTrigger = true;
         groundProbe.offset = new Vector2(0f, -0.05f);
         groundProbe.radius = 0.18f;
+    }
+
+    private int GetAllowedJumpCount()
+    {
+        return doubleJumpUnlocked ? Mathf.Max(2, maxJumpCount) : 1;
+    }
+
+    private bool TrySpendStamina(float amount)
+    {
+        if (playerResources == null)
+        {
+            playerResources = PlayerResources.GetOrAdd(gameObject);
+        }
+
+        return playerResources == null || playerResources.TrySpendStamina(amount);
+    }
+
+    private float GetCurrentMoveSpeed()
+    {
+        return Mathf.Max(0f, moveSpeed + progressionMoveSpeedBonus);
     }
 
     private bool CheckWall(Vector2 direction)
@@ -560,6 +676,35 @@ public class PlayerMovement : MonoBehaviour
     private bool IsLockedIn(PlayerState state)
     {
         return hasLockedState && lockedState == state;
+    }
+
+    private bool CanStartCombatAction()
+    {
+        return !IsDead && !isDashing && !IsMovementLocked();
+    }
+
+    private bool IsMovementLocked()
+    {
+        return hasLockedState && lockedState != PlayerState.Dead;
+    }
+
+    private bool CanMoveDuringAttackLock()
+    {
+        return hasLockedState
+            && lockedState == PlayerState.Attack
+            && !IsDead
+            && !isDashing
+            && attackMoveSpeedMultiplier > 0f;
+    }
+
+    private static bool IsCombatActionState(PlayerState state)
+    {
+        return state == PlayerState.Attack
+            || state == PlayerState.Block
+            || state == PlayerState.Parry
+            || state == PlayerState.ChargeAttack
+            || state == PlayerState.SwordWave
+            || state == PlayerState.Ultimate;
     }
 
     private void ClearLandingState()

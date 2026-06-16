@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64613fc3668acc4c9bcce48217a819b, type: 3}
+  m_Name: YaoshuiHighQualityMaterials95
+  m_EditorClassIdentifier: 
+  itemId: Attack Potion
+  displayName: Attack Potion
+  description: 
+  itemType: 3
+  icon: {fileID: 1572804017, guid: 86ad7af2c67ceef4bbfc98c67788b77b, type: 3}
+  materialType: 0
+  consumableType: 1
+  stackable: 1
+  maxStack: 99
+  currencyType: 0
+  currencyValuePerItem: 1
+  restoreHealth: 0
+  restoreMana: 0
+  restoreStamina: 0
+  restorePoise: 0
+  weaponAttackBonus: 0
+  defenseBonus: 0
+  maxHealthBonus: 0
+  maxManaBonus: 0
+  maxStaminaBonus: 0
+  poiseBonus: 0
+  agilityBonus: 0
