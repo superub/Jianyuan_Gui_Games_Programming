@@ -1,54 +1,34 @@
-# Jianyuan_Gui_Games_Programming
-Games Programming course repository for Unity assignments and the final game project.
+# Jianyuan Gui Games Programming
 
-## Overview
-This repository contains both classroom deliverables and the long-term final project.
+This repository contains my Games Programming coursework and the main Unity final project.
 
-The current featured project is **AshenSpire / 灰烬尖塔**:
+## Featured Project: Ashen Spire
 
-- Genre: `2D pixel ACT + ARPG`
-- Style: dark fantasy, ruined kingdom, ash, gothic village ruins
-- Engine target: `Unity 2022.3.62f3`
-- Current production scope: one polished starting-map vertical slice
+`ashen-spire/` is the main final project: a 2D pixel ACT/ARPG vertical slice built in Unity.
 
-## Current Repository Contents
-- [assignments/solar-system-demo](</D:/LearnProject/Jianyuan_Gui_Games_Programming/assignments/solar-system-demo>): completed classroom Unity assignment
-- `ashen-spire/`: main final-project Unity repository directory
-- `prototype.jpg`: early visual reference
+The game is set in a ruined ash-covered village. The player wakes near a shrine, explores the village, talks to NPCs, gathers resources, fights monsters, upgrades abilities, and eventually challenges the Ashen Knight boss.
 
-## Main Project: AshenSpire
-**AshenSpire / 灰烬尖塔** is the formal final project for this course.
+## Project Snapshot
 
-### Current Project Positioning
-- Genre: `2D pixel ACT + ARPG`
-- Perspective: side-scrolling exploration and real-time combat
-- Current map scope: `Ashen Village / 灰烬村` only
-- Current deliverable goal: a playable vertical slice with movement, combat, NPC interaction, and a clear beginning-to-exit flow
+- Engine: Unity 2022.3.62f3
+- Genre: 2D side-scrolling ACT/ARPG
+- Theme: dark fantasy village, ash, ruins, shrine, fallen knight
+- Current scope: one playable village map vertical slice
+- Main scene: `ashen-spire/Assets/Scenes/MainWorld.unity`
+- Start menu scene: `ashen-spire/Assets/Scenes/StartMenu.unity`
 
-### Current One-Sentence Pitch
-An amnesiac warrior awakens near a ruined ash-covered village and fights through its broken roads, chapel, and outer gate to uncover the first clues of a fallen kingdom.
+## Current Gameplay Features
 
-### Current Development Focus
-1. Complete one formal starting map.
-2. Stabilize player movement, combat, and state logic.
-3. Add basic enemies, NPCs, and UI.
-4. Establish a strong art direction and clean Unity project structure.
-
-### Current Key Characters
-- Ash, the player character
-- Sister Aileen
-- Ulf the Blacksmith
-- Moen the Merchant
-
-### Current Map Scope
-- Awakening Shrine
-- Village Approach
-- Main Village Road
-- Chapel
-- Blacksmith Area
-- Outer Gate / Exit
+- Player movement, jump, wall slide, dash, double jump, combo attacks, block, parry, charged attack, sword wave, ultimate skill, and enchant skill
+- Health, mana, stamina, poise, strength, agility, defense, endurance, and progression stats
+- Melee enemies, ranged enemies, boss enemy, poise break logic, loot drops, and resource nodes
+- Inventory, equipment, consumables, quick slots, shops, chest rewards, and item pickups
+- Quest system, NPC dialogue, CG cutscenes, shrine save/upgrade menu, and statue-based world refresh
+- Main HUD, pause menu, skill guide, developer modifier, and save slots
+- Scene music, player running sound, attack sound, ashfall ambience effect, and visual status shaders
 
 ## Repository Structure
+
 ```text
 Jianyuan_Gui_Games_Programming/
   assignments/
@@ -58,21 +38,65 @@ Jianyuan_Gui_Games_Programming/
     Docs/
     Packages/
     ProjectSettings/
+  demo/
   prototype.jpg
   README.md
 ```
 
-## Unity Project Notes
-- Unity-generated folders such as `Library/`, `Temp/`, `Logs/`, and `UserSettings/` are not committed
-- The classroom solar system project remains separate from the final project
-- Recommended Unity version for AshenSpire: `2022.3.62f3`
+## Unity Project Structure
 
-## Goal
-The current target is not a full multi-region game yet, but a solid playable foundation that already demonstrates:
+```text
+ashen-spire/Assets/
+  Animations/
+  Art/
+  Audio/
+  Editor/
+  Items/
+  Materials/
+  Prefabs/
+  Quests/
+  Scenes/
+  Scripts/
+  Shaders/
+  Tilemaps/
+```
 
-- stable movement
-- stable combat
-- one complete map
-- NPC interaction
-- atmosphere and visual direction
-- a clean base for later expansion
+The script folder is organized by gameplay responsibility:
+
+```text
+Scripts/
+  Audio/
+  Bosses/
+  Camera/
+  Combat/
+  Effects/
+  Enemies/
+  Interactables/
+  Inventory/
+  NPC/
+  Player/
+  Quests/
+  Respawn/
+  Save/
+  Scene/
+  UI/
+```
+
+## How To Open
+
+1. Install Unity `2022.3.62f3` or a compatible Unity 2022.3 LTS version.
+2. Open Unity Hub.
+3. Add the project folder: `ashen-spire/`.
+4. Open `Assets/Scenes/StartMenu.unity` or `Assets/Scenes/MainWorld.unity`.
+5. Press Play.
+
+## Notes
+
+- Unity generated folders such as `Library/`, `Temp/`, `Logs/`, `obj/`, and `UserSettings/` are intentionally not committed.
+- Large binary game assets may be tracked with Git LFS.
+- The `assignments/` folder is kept separate from the final project.
+- The `demo/` folder contains exported or presentation-related demo files when available.
+
+## Current Goal
+
+The current target is not a full multi-region game yet. The goal is a polished playable vertical slice with a complete village flow, stable combat, clear progression, NPC interaction, item systems, quests, and a final boss encounter.
